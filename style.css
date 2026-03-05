@@ -1,0 +1,16 @@
+body{
+    display: flex;
+    align-items: flex-start;
+}
+.Blue {
+    padding: 100px;
+    background-color: rgb(0, 102, 255);
+}
+ .yo {
+    padding: 20px;
+    margin: 10px;
+    background-color: rgb(251, 222, 1);
+ }
+ .flex {
+    display: flex; 
+ }
